@@ -1,0 +1,501 @@
+Year (year),State Name (state_name),State Code (state_code),District Name (district_name),District Code (district_code),Block Name (block_name),Block Code (block_code),Village Name (village_name),Village Code (village_code),Nutrient Type (nutrient_type),Nutrient Name (nutrient_name),Nutrient Level (nutrient_level),Value (value)
+2024-25,Madhya Pradesh,23,Raisen,421,Obaidallaganj,3938,Pahad Khedi,484398,Micro,Manganese,Sufficient,6
+2024-25,Assam,18,Hojai,709,Lumding,2669,Hatikhuli No.3,285454,Macro,Phosphorus,Medium,16
+2023-24,Meghalaya,17,West Garo Hills,278,Salsella,2480,Abima,272907,Macro,Soil Ph,Alkaline,0
+2024-25,West Bengal,19,Nadia,320,Krishnagar-I,3035,Bishnupur,321699,Micro,Iron,Sufficient,41
+2024-25,Tamil Nadu,33,Thanjavur,586,Ammapettai,6320,Edaiyiruppu,638630,Micro,Boron,Sufficient,98
+2023-24,West Bengal,19,Bankura,305,Chhatna,2777,Simla,326566,Macro,Electrical Conductivity,Saline,0
+2024-25,Jharkhand,20,Hazaribagh,332,Chalkusha,6711,Sudan,368378,Micro,Manganese,Deficient,0
+2024-25,Bihar,10,Gaya,196,Mohanpur,1748,Baijnathpur,257160,Micro,Iron,Deficient,0
+2024-25,Madhya Pradesh,23,Harda,408,Khirkiya,3853,Rahata Kalan,486617,Macro,Nitrogen,Low,13
+2024-25,Karnataka,29,Haveri,540,Byadgi,5854,Kengond,604318,Micro,Zinc,Sufficient,12
+2024-25,Odisha,21,Bhadrak,348,Chandabali,3326,Bijaypatana,395439,Macro,Potassium,Low,2
+2023-24,West Bengal,19,Hooghly,312,Balagarh,2888,Baksagari,324992,Micro,Copper,Deficient,0
+2024-25,Bihar,10,Katihar,201,Barsoi,1802,Sulif,225083,Macro,Electrical Conductivity,Non Saline,2
+2024-25,Tamil Nadu,33,Kancheepuram,574,Uttiramerur,6186,Pandavakkam,629819,Macro,Organic Carbon,Medium,0
+2024-25,West Bengal,19,Bankura,305,Chhatna,2777,Bhandar Ber,326573,Micro,Sulphur,Sufficient,2
+2024-25,Odisha,21,Kalahandi,358,Golamunda,3411,Kuhura,423584,Macro,Phosphorus,Low,0
+2024-25,Madhya Pradesh,23,Narsimhapur,418,Gotegaon,3923,Tirka,490594,Macro,Nitrogen,Medium,1
+2023-24,Maharashtra,27,Chandrapur,473,Chandrapur,4355,Marada,541330,Macro,Potassium,Low,0
+2023-24,Maharashtra,27,Buldhana,472,Malkapur,4345,Telkhed,528599,Micro,Boron,Deficient,2
+2023-24,Madhya Pradesh,23,Ratlam,423,Jaora,3950,Arjala,470159,Macro,Phosphorus,High,0
+2024-25,West Bengal,19,Uttar Dinajpur,311,Itahar,2883,Chhayghara (H),310151,Micro,Zinc,Deficient,8
+2023-24,Chhattisgarh,22,Kabeerdham,382,Bodla,3665,Bodla,931419,Macro,Potassium,Medium,0
+2024-25,Rajasthan,8,Bharatpur,91,Uchain,7402,Bahra Rekhpura,75215,Micro,Copper,Sufficient,59
+2024-25,Rajasthan,8,Tonk,116,Tonk,790,Darda Hind,93024,Macro,Phosphorus,Medium,0
+2024-25,Gujarat,24,Devbhumi Dwarka,674,Okhamandal,4131,Mevasa,513459,Micro,Sulphur,Sufficient,33
+2024-25,West Bengal,19,Hooghly,312,Chanditala-Ii,2890,Jagannathbati,325646,Micro,Boron,Sufficient,16
+2024-25,Rajasthan,8,Dungarpur,99,Sagwara,672,Padardi Bari,97970,Macro,Phosphorus,Medium,9
+2023-24,Rajasthan,8,Sikar,114,Sri Madhopur,780,Nangal Bhim,82097,Micro,Copper,Deficient,0
+2024-25,Rajasthan,8,Dholpur,98,Rajakhera,668,Khurili,76125,Macro,Phosphorus,Low,0
+2023-24,Andhra Pradesh,28,Vizianagaram,521,Dattirajeru,5629,Ingilapalle,582672,Micro,Iron,Sufficient,27
+2024-25,Jharkhand,20,Saraikela Kharsawan,341,Kharsawan,3249,Saharbera,378753,Macro,Potassium,High,0
+2024-25,West Bengal,19,Purulia,321,Arsha,3044,Rugri,331178,Micro,Copper,Deficient,0
+2023-24,Uttarakhand,5,Pauri Garhwal,52,Khirsu,404,Markhola,45539,Macro,Potassium,Medium,29
+2023-24,Gujarat,24,Amreli,439,Rajula,4069,Rajparda,515961,Macro,Nitrogen,Medium,0
+2024-25,Karnataka,29,Mandya,544,Malvalli,5881,Chottanahalli,614802,Macro,Nitrogen,High,0
+2024-25,Bihar,10,Gaya,196,Gaya Town,1741,Bhikhanpur,255371,Macro,Soil Ph,Acidic,0
+2023-24,West Bengal,19,South 24 Parganas,304,Kulpi,2762,Ulkimari,334521,Macro,Soil Ph,Neutral,2
+2024-25,Bihar,10,Katihar,201,Barsoi,1802,Chandi,225008,Macro,Nitrogen,High,0
+2023-24,Rajasthan,8,Sirohi,115,Abu Road,781,Chotila,90166,Macro,Phosphorus,Low,0
+2024-25,Gujarat,24,Navsari,453,Navsari,4182,Khadsupa,522896,Micro,Boron,Sufficient,21
+2023-24,Jammu And Kashmir,1,Rajouri,12,Kalakote,114,Dhalyote,1511,Macro,Soil Ph,Acidic,0
+2023-24,Gujarat,24,Jamnagar,447,Kalavad,4127,Balambhadi,513837,Macro,Phosphorus,High,9
+2023-24,Rajasthan,8,Jodhpur,107,Mandor,726,Bora Was,84921,Macro,Nitrogen,High,0
+2024-25,West Bengal,19,Paschim Medinipur,318,Narayangarh,2995,Torra,343124,Macro,Nitrogen,High,0
+2024-25,Gujarat,24,Patan,455,Santalpur,4200,Undargadha,508664,Macro,Organic Carbon,Low,12
+2024-25,Madhya Pradesh,23,Katni,413,Bahoriband,3886,Chhuriya,488606,Micro,Iron,Deficient,6
+2023-24,West Bengal,19,Dakshin Dinajpur,310,Tapan,2877,Srirampur,311472,Micro,Boron,Sufficient,2
+2023-24,West Bengal,19,Jalpaiguri,314,Matiali,2928,Khariarbandar,307006,Micro,Sulphur,Sufficient,0
+2024-25,Karnataka,29,Chikkamagaluru,532,Chikkamagaluru,5802,Eswarahalli,609802,Macro,Phosphorus,High,97
+2023-24,Maharashtra,27,Kolhapur,480,Panhala,4427,Amatewadi,567138,Micro,Zinc,Deficient,0
+2024-25,Madhya Pradesh,23,Alirajpur,639,Udaigarh,3884,Chhoti Jhiri,504996,Micro,Boron,Deficient,23
+2024-25,Gujarat,24,Gir Somnath,675,Sutrapada,4141,Solaj,515089,Micro,Manganese,Deficient,22
+2023-24,Andhra Pradesh,28,Alluri Sitharama Raju,745,Hukumpeta,5597,Kunturla,584442,Micro,Sulphur,Sufficient,1
+2023-24,Bihar,10,Purbi Champaran,213,Kalyanpur,1979,Ahimanwan,218301,Micro,Sulphur,Sufficient,78
+2024-25,Gujarat,24,Kheda,450,Mahudha,4160,Dhandhodi,517654,Micro,Iron,Sufficient,33
+2024-25,Andhra Pradesh,28,Anakapalli,744,Chodavaram,5590,Muddurthi,586230,Macro,Phosphorus,Low,0
+2024-25,Madhya Pradesh,23,Narmadapuram,409,Kesla,3858,Nagpur Kala,487343,Macro,Phosphorus,Medium,15
+2024-25,Meghalaya,17,West Garo Hills,278,Demdema,7181,Haribhanga,272774,Macro,Nitrogen,Medium,36
+2024-25,Uttar Pradesh,9,Banda,128,Tindwari,941,Tara Bangar,941400,Macro,Organic Carbon,Low,86
+2024-25,Odisha,21,Balangir,345,Bangomunda,3286,Palasakhanda,421344,Macro,Phosphorus,Medium,2
+2024-25,Uttar Pradesh,9,Prayagraj,120,Soraon,848,Judapur Dandu,161076,Macro,Electrical Conductivity,Non Saline,100
+2023-24,Gujarat,24,Amreli,439,Rajula,4069,Kherali Moti,515933,Micro,Copper,Sufficient,10
+2024-25,Karnataka,29,Raichur,546,Lingsugur,5894,Adapur,600374,Micro,Manganese,Sufficient,8
+2024-25,Jharkhand,20,Koderma,334,Markacho,3184,Dumardiha,350175,Macro,Phosphorus,Medium,3
+2024-25,Odisha,21,Kalahandi,358,Karlamunda,3415,Juradubara,422604,Micro,Sulphur,Deficient,23
+2024-25,Gujarat,24,Dahod,445,Dhanpur,4113,Navanagar,519645,Micro,Zinc,Deficient,34
+2024-25,Bihar,10,Jehanabad,199,Kako,1783,Jalalpur,260332,Macro,Soil Ph,Acidic,0
+2023-24,Rajasthan,8,Jhalawar,105,Bakani,707,Bor Kheri,104223,Macro,Potassium,High,1
+2024-25,Rajasthan,8,Pali,111,Sojat,759,Rayara Kalan & Khurd,90697,Micro,Manganese,Deficient,0
+2023-24,West Bengal,19,Hooghly,312,Singur,2902,Dansi,325535,Macro,Potassium,High,11
+2023-24,Andhra Pradesh,28,Tirupati,752,Doravarisatram,5384,Meezuru,592723,Macro,Soil Ph,Neutral,3
+2024-25,Rajasthan,8,Bharatpur,91,Nadbai,615,Lakhanpur,74515,Macro,Nitrogen,Medium,0
+2023-24,Jharkhand,20,Giridih,329,Jamua,3140,Chitra Pahari,351385,Micro,Boron,Sufficient,9
+2023-24,Andhra Pradesh,28,Sri Sathya Sai,754,Penukonda,4729,Cherlopalle,595427,Micro,Manganese,Sufficient,2
+2024-25,Madhya Pradesh,23,Singrauli,638,Chitrangi,4019,Khamhariya Kalan,503540,Macro,Nitrogen,High,0
+2024-25,Madhya Pradesh,23,Maihar,784,Maihar,3975,Hardaspur,464738,Macro,Soil Ph,Neutral,37
+2024-25,Bihar,10,Banka,190,Chandan,1649,Tola Baratanr,241639,Macro,Soil Ph,Neutral,5
+2023-24,Gujarat,24,Gandhinagar,446,Kalol,4120,Golthara,511141,Micro,Iron,Sufficient,0
+2024-25,Tamil Nadu,33,Karur,576,Karur,6200,N.Kadambankurichi,635552,Macro,Nitrogen,Medium,0
+2023-24,Gujarat,24,Anand,440,Umreth,4078,Navapura,516883,Micro,Zinc,Deficient,0
+2024-25,Bihar,10,Gaya,196,Tankuppa,1753,Khalari,256668,Micro,Manganese,Deficient,0
+2023-24,Karnataka,29,Shivamogga,547,Sorab,5903,Halesoraba,607558,Micro,Manganese,Deficient,0
+2024-25,Chhattisgarh,22,Sukma,642,Sukma,3623,Sonakuknar,450644,Macro,Phosphorus,Medium,198
+2023-24,Madhya Pradesh,23,Umaria,436,Manpur,4040,Semra,467941,Micro,Zinc,Deficient,1
+2024-25,Rajasthan,8,Jaisalmer,103,Jaisalmer,697,Karmon Ki Dhani,86091,Micro,Sulphur,Sufficient,0
+2023-24,Maharashtra,27,Raigad,491,Karjat,4526,Kondiwade,553685,Macro,Organic Carbon,Medium,0
+2023-24,Rajasthan,8,Baran,89,Kishanganj,601,Barooni,103034,Macro,Organic Carbon,Medium,2
+2024-25,Himachal Pradesh,2,Hamirpur,17,Bamsan,145,Tikkar Upparla (44/47),17819,Micro,Copper,Deficient,0
+2023-24,Gujarat,24,Sabar Kantha,458,Khedbrahma,4224,Matoda,509824,Macro,Soil Ph,Neutral,10
+2024-25,Tamil Nadu,33,Vellore,595,Anaicut,6434,Melarasampattu,630867,Macro,Potassium,Medium,22
+2024-25,Karnataka,29,Mandya,544,Pandavapura,5884,Talekere,614046,Micro,Sulphur,Deficient,15
+2023-24,Rajasthan,8,Churu,96,Ratangarh,656,Balrampur,70577,Macro,Organic Carbon,High,0
+2024-25,Jharkhand,20,Giridih,329,Dumri,3136,Bhandaro,352602,Macro,Phosphorus,Medium,1
+2023-24,Madhya Pradesh,23,Dewas,402,Tonk Khurd,3815,Panda,473269,Micro,Boron,Sufficient,12
+2024-25,Andhra Pradesh,28,Prakasam,517,Ardhaveedu,5455,Bollu Palle,590877,Micro,Manganese,Sufficient,1
+2023-24,Jammu And Kashmir,1,Baramulla,3,Singhpora,30,Hanjiwara,2374,Micro,Iron,Deficient,0
+2024-25,Maharashtra,27,Washim,499,Mangrulpir,4614,Pur,530721,Macro,Phosphorus,Medium,0
+2023-24,Uttar Pradesh,9,Deoria,137,Bhagalpur,1050,Kurawal Tara,191448,Micro,Iron,Sufficient,97
+2023-24,Rajasthan,8,Banswara,88,Gangar Talai,6822,Khoonta Veerji,99504,Macro,Nitrogen,High,0
+2024-25,Bihar,10,Kaimur (Bhabua),200,Chand,1791,Patesar,249714,Micro,Manganese,Sufficient,5
+2023-24,Rajasthan,8,Jhalawar,105,Jhalrapatan,709,Urmal,104045,Micro,Boron,Deficient,0
+2023-24,West Bengal,19,Paschim Medinipur,318,Garbeta-Ii,2982,Teskona,336596,Micro,Boron,Sufficient,0
+2024-25,Odisha,21,Rayagada,370,Muniguda,3554,Laxmipur,424694,Macro,Phosphorus,Low,3
+2023-24,Jharkhand,20,Khunti,606,Torpa,3236,Dumangdiri,374939,Macro,Electrical Conductivity,Non Saline,14
+2024-25,Gujarat,24,Sabar Kantha,458,Prantij,4228,Lalpur (Jenpur),510621,Macro,Soil Ph,Alkaline,2
+2024-25,Tamil Nadu,33,Salem,584,Peddanaickenpalayam,6300,Mannur,634237,Micro,Boron,Deficient,0
+2023-24,Rajasthan,8,Karauli,108,Nadauti,732,Gidani,76359,Micro,Copper,Deficient,8
+2024-25,Sikkim,11,Pakyong,741,Reghu,6537,Lamaten,261358,Micro,Iron,Deficient,15
+2024-25,Bihar,10,Rohtas,215,Chenari,2012,Bhabhasi,251895,Micro,Copper,Sufficient,10
+2024-25,Gujarat,24,Bhavnagar,443,Talaja,4107,Nani Babariyat,516583,Micro,Iron,Deficient,15
+2024-25,Madhya Pradesh,23,Bhind,395,Gohad,3773,Bhyani,453321,Micro,Manganese,Sufficient,13
+2024-25,Jammu And Kashmir,1,Samba,624,Purmandal,62,Anand Pur,6339,Macro,Soil Ph,Neutral,11
+2023-24,West Bengal,19,Purba Medinipur,317,Patashpur-Ii,2966,Tupchibar,345065,Macro,Organic Carbon,Medium,2
+2024-25,Bihar,10,Saharsa,216,Mahishi,2031,Mahesraho,226368,Macro,Phosphorus,Medium,2
+2024-25,Bihar,10,Bhojpur,193,Piro,1697,Sugibal,247351,Micro,Iron,Deficient,3
+2024-25,Madhya Pradesh,23,Ujjain,435,Mahidpur,4036,Petlawad,471263,Micro,Boron,Deficient,14
+2024-25,Madhya Pradesh,23,Rewa,424,Gangev,3954,Bahera Lakhan Khorihan 351,465704,Micro,Manganese,Sufficient,9
+2024-25,Bihar,10,Madhepura,205,Madhepura,1842,Balam,225881,Macro,Electrical Conductivity,Non Saline,28
+2023-24,Rajasthan,8,Tonk,116,Newai,788,Jodhpuriya,92809,Micro,Sulphur,Sufficient,0
+2024-25,West Bengal,19,Birbhum,307,Sainthia,2843,Jagannathpur,317282,Micro,Manganese,Sufficient,24
+2024-25,Tamil Nadu,33,Tiruppur,634,Gudimangalam,6104,Kondampatti,644889,Macro,Electrical Conductivity,Non Saline,13
+2023-24,Madhya Pradesh,23,Rewa,424,Raipur Karchuliyan,3959,Koliya,467366,Micro,Sulphur,Sufficient,9
+2024-25,Gujarat,24,Dahod,445,Singvad,7124,Navipuri,519246,Micro,Copper,Sufficient,30
+2024-25,Madhya Pradesh,23,Jabalpur,411,Jabalpur,3866,Mangeli,489862,Macro,Organic Carbon,Low,0
+2024-25,Madhya Pradesh,23,Seoni,428,Kurai,3992,Chakki Khamriya,497055,Micro,Manganese,Sufficient,58
+2024-25,Gujarat,24,Junagadh,448,Mendarda,4139,Chiroda,514683,Macro,Organic Carbon,Low,29
+2024-25,Gujarat,24,Mahesana,451,Kheralu,4168,Samoja,509241,Micro,Iron,Deficient,24
+2024-25,Maharashtra,27,Gadchiroli,475,Armori,4372,Arsoda,538516,Micro,Boron,Sufficient,45
+2023-24,Tamil Nadu,33,Tiruvannamalai,593,Anakkavur,6403,Alathur,631431,Micro,Zinc,Sufficient,69
+2024-25,Chhattisgarh,22,Kabeerdham,382,Bodla,3665,Taro,439476,Macro,Electrical Conductivity,Non Saline,99
+2024-25,Maharashtra,27,Solapur,496,Karmala,4580,Kem,561885,Micro,Manganese,Sufficient,22
+2024-25,Odisha,21,Baleshwar,346,Baleshwar,3299,Nima,392512,Macro,Nitrogen,Medium,0
+2023-24,Madhya Pradesh,23,Shahdol,429,Sohagpur,3999,Bhamraha,501243,Macro,Nitrogen,Medium,3
+2024-25,Gujarat,24,Jamnagar,447,Lalpur,4130,Meghnugam,513876,Macro,Nitrogen,Low,13
+2023-24,West Bengal,19,Bankura,305,Khatra-I,2783,Dhahala,329076,Macro,Nitrogen,Low,1
+2024-25,Bihar,10,Jamui,198,Sono,1779,Tola Pachpahri,259180,Macro,Organic Carbon,Medium,1
+2024-25,Andhra Pradesh,28,Kakinada,746,Kotananduru,4889,Kakarapalle,586947,Micro,Manganese,Deficient,24
+2024-25,Odisha,21,Mayurbhanj,365,Khunta,3499,Srirampur,390833,Micro,Sulphur,Sufficient,0
+2024-25,Odisha,21,Balangir,345,Belpara,3287,Juba,420942,Micro,Sulphur,Sufficient,51
+2024-25,Haryana,6,Rewari,72,Nahar,539,Jholri (26),62343,Macro,Nitrogen,Medium,0
+2024-25,Madhya Pradesh,23,Guna,406,Chanchoda,3845,Madagan Mafi,499586,Micro,Manganese,Deficient,1
+2024-25,Bihar,10,Kaimur (Bhabua),200,Adhaura,1787,Sikari,250531,Macro,Soil Ph,Acidic,0
+2023-24,Jharkhand,20,Giridih,329,Dhanwar,3135,Lalbazar,351081,Macro,Electrical Conductivity,Saline,0
+2024-25,Jharkhand,20,Palamu,338,Hariharganj,3209,Langurahi',365288,Macro,Nitrogen,Medium,32
+2024-25,Odisha,21,Nuapada,368,Nuapada,3534,Dharambandha,421756,Macro,Nitrogen,Low,9
+2023-24,Andhra Pradesh,28,Kurnool,511,Aspari,5152,Billekallu,594175,Micro,Zinc,Sufficient,7
+2024-25,Odisha,21,Khordha,362,Balianta,3456,Budhipada,407587,Macro,Potassium,Low,1
+2024-25,West Bengal,19,Murshidabad,319,Lalgola,3015,Karttikpur,314220,Macro,Phosphorus,Medium,0
+2023-24,Rajasthan,8,Alwar,87,Malkheda,7391,Mahwa Kalan,72820,Micro,Manganese,Deficient,0
+2024-25,Telangana,36,Khammam,509,Thallada,5089,Laxmipuram,579780,Micro,Iron,Sufficient,11
+2024-25,Karnataka,29,Bagalkote,524,Badami,5753,Chinchalakatti,598654,Macro,Potassium,High,2
+2024-25,Madhya Pradesh,23,Jhabua,412,Rama,3880,Daulatpura,504795,Micro,Manganese,Sufficient,142
+2023-24,Madhya Pradesh,23,Mauganj,766,Mauganj,3957,Ahiri,466642,Micro,Iron,Deficient,22
+2024-25,Chhattisgarh,22,Bemetara,650,Saja,3640,Sondongri,442171,Macro,Nitrogen,Low,175
+2024-25,Rajasthan,8,Tonk,116,Tonk,790,Mahuwa,93088,Macro,Potassium,Low,0
+2023-24,Gujarat,24,Chhotaudepur,668,Sankheda,4264,Vadiya (Bihora),520871,Macro,Phosphorus,High,0
+2024-25,Jammu And Kashmir,1,Jammu,5,Maira Mandrian,6864,Barui,5465,Macro,Soil Ph,Acidic,0
+2024-25,Odisha,21,Balangir,345,Khaprakhol,3290,Bagdia,420785,Macro,Nitrogen,High,0
+2024-25,Himachal Pradesh,2,Shimla,23,Chhohara,186,Shagli (19),26578,Macro,Electrical Conductivity,Saline,0
+2024-25,Bihar,10,Nawada,210,Rajauli,1924,Jogni Kanak Jot,258493,Macro,Nitrogen,High,0
+2024-25,Gujarat,24,Surendranagar,460,Thangadh,7136,Amarapar,512314,Macro,Organic Carbon,Low,19
+2024-25,Andhra Pradesh,28,Nandyal,755,Bethamcherla,5156,Emboy,594237,Macro,Soil Ph,Neutral,61
+2024-25,Tamil Nadu,33,Tirunelveli,592,Palayamkottai,6395,Vellakoil,933726,Macro,Phosphorus,High,2
+2023-24,West Bengal,19,Jhargram,703,Binpur-I,2972,Bandarbani,335943,Micro,Zinc,Deficient,4
+2024-25,Rajasthan,8,Bhilwara,92,Hurda,622,Balwantpura,94806,Micro,Copper,Deficient,0
+2023-24,Madhya Pradesh,23,Rajgarh,422,Khilchipur,3943,Ghatakhedi,479154,Macro,Electrical Conductivity,Saline,51
+2023-24,West Bengal,19,Paschim Medinipur,318,Garbeta-I,2981,Amlagora (Ct),337141,Macro,Electrical Conductivity,Saline,1
+2024-25,Uttar Pradesh,9,Bahraich,125,Chitaura,895,Mallapur,171875,Macro,Phosphorus,High,0
+2024-25,Chhattisgarh,22,Bastar,374,Bastar,3593,Bhainsgaon,449286,Macro,Organic Carbon,Low,119
+2024-25,Bihar,10,Purnia,214,Dagraua,2002,Tengari,224106,Micro,Manganese,Deficient,0
+2023-24,Rajasthan,8,Jhalawar,105,Khanpur,710,Badan Kheri,103862,Micro,Copper,Deficient,0
+2024-25,Madhya Pradesh,23,Dhar,403,Sardarpur,3826,Moyal Kheda,474622,Micro,Manganese,Sufficient,1
+2023-24,Madhya Pradesh,23,Ratlam,423,Bajna,3949,Kupada Chhatri,470728,Micro,Copper,Sufficient,3
+2024-25,Maharashtra,27,Gadchiroli,475,Mulchera,4381,Marpalli,539489,Macro,Potassium,High,0
+2024-25,Bihar,10,Khagaria,202,Gogri,1817,Kazichak,238721,Macro,Nitrogen,Medium,0
+2023-24,Andhra Pradesh,28,Eluru,748,Pedavegi,5738,Jagannadhapuram,588383,Micro,Manganese,Sufficient,40
+2023-24,Gujarat,24,Devbhumi Dwarka,674,Okhamandal,4131,Nageshvar,513462,Macro,Phosphorus,High,4
+2023-24,Uttar Pradesh,9,Mirzapur,170,Hallia,1401,Hathera,212023,Macro,Soil Ph,Acidic,0
+2024-25,Bihar,10,Patna,212,Bihta,1950,Nathupur,245453,Micro,Iron,Sufficient,17
+2024-25,Madhya Pradesh,23,Guna,406,Raghogarh,3847,Kudai Dang,499404,Macro,Potassium,Low,8
+2024-25,Odisha,21,Koraput,363,Boipariguda,3467,Andari,429444,Micro,Iron,Deficient,0
+2024-25,Madhya Pradesh,23,Umaria,436,Karkeli,4039,Lalpur,467629,Macro,Potassium,High,5
+2023-24,Gujarat,24,Mahisagar,669,Lunawada,4191,Manajina Muvada,518159,Micro,Manganese,Deficient,2
+2023-24,Jharkhand,20,Deoghar,324,Sarwan,3089,Ghorparas,353749,Micro,Sulphur,Sufficient,4
+2024-25,Jharkhand,20,Khunti,606,Rania,3231,Dahu,375003,Micro,Sulphur,Deficient,42
+2023-24,Tamil Nadu,33,Thiruvallur,589,Ellapuram,6346,Thamaaraipakkam,629021,Macro,Electrical Conductivity,Non Saline,1
+2023-24,Rajasthan,8,Udaipur,117,Rishbhdeo,6851,Samret,107590,Macro,Organic Carbon,High,0
+2024-25,Tamil Nadu,33,Coimbatore,569,Sultanpet,6115,Senjeriputhur,644395,Macro,Potassium,High,109
+2024-25,Andhra Pradesh,28,Tirupati,752,Naidupeta,5399,Kallipedu,592620,Macro,Nitrogen,High,0
+2024-25,Bihar,10,Pashchim Champaran,211,Bagaha-Ii,1929,Paikaulia,216110,Macro,Nitrogen,Low,12
+2023-24,Chhattisgarh,22,Jashpur,380,Kansabel,3653,Hathgarha,433760,Macro,Organic Carbon,Medium,0
+2024-25,Rajasthan,8,Dausa,97,Sikrai,664,Nandri,78312,Macro,Potassium,Low,0
+2024-25,Andhra Pradesh,28,Parvathipuram Manyam,743,Komarada,5639,Sankesu,581776,Micro,Boron,Deficient,5
+2024-25,Jharkhand,20,Simdega,342,Kersai,6612,Baghdega,376522,Macro,Organic Carbon,High,0
+2023-24,Gujarat,24,Panch Mahals,454,Kalol,4189,Kanod,518654,Macro,Phosphorus,Medium,2
+2024-25,Bihar,10,Gaya,196,Fatehpur,1740,Jharaha,257015,Macro,Nitrogen,High,0
+2024-25,Bihar,10,Samastipur,217,Singhia,2054,Bela,237250,Micro,Sulphur,Deficient,0
+2023-24,Rajasthan,8,Jhunjhunu,106,Singhana,7457,Sanwlod,71378,Macro,Organic Carbon,High,0
+2024-25,Odisha,21,Ganjam,354,Aska,3364,Balichai,411231,Macro,Organic Carbon,High,8
+2023-24,West Bengal,19,Malda,316,Chanchal-I,2933,Sahabajpur,312198,Micro,Copper,Deficient,0
+2024-25,Rajasthan,8,Hanumangarh,101,Hanumangarh,682,8 Hmh,67681,Micro,Manganese,Deficient,1
+2023-24,Himachal Pradesh,2,Shimla,23,Kotkhai,7492,Pungrish (127),26328,Macro,Electrical Conductivity,Saline,0
+2023-24,Rajasthan,8,Udaipur,117,Gogunda,796,Rawliya Khurd,105672,Macro,Potassium,Low,0
+2023-24,Uttar Pradesh,9,Auraiya,122,Auraiya,861,Babayan Mustkil,148698,Macro,Phosphorus,Low,1
+2023-24,West Bengal,19,Murshidabad,319,Lalgola,3015,Mahishasthal,314177,Macro,Electrical Conductivity,Non Saline,2
+2024-25,Bihar,10,Nawada,210,Rajauli,1924,Choutha,258393,Macro,Nitrogen,Low,3
+2023-24,Madhya Pradesh,23,Barwani,393,Thikri,3760,Sandewa,478251,Macro,Soil Ph,Alkaline,0
+2024-25,Himachal Pradesh,2,Solan,25,Kandaghat,201,Damdhar (483),22486,Micro,Zinc,Sufficient,21
+2023-24,Karnataka,29,Chikkamagaluru,532,Chikkamagaluru,5802,Lakya,609781,Macro,Soil Ph,Neutral,8
+2024-25,Odisha,21,Puri,369,Kanas,3541,Tipuri,409568,Micro,Manganese,Deficient,7
+2023-24,Madhya Pradesh,23,Damoh,400,Jabera,3803,Bhineni,462630,Micro,Zinc,Sufficient,37
+2024-25,Rajasthan,8,Pratapgarh,629,Chhoti Sadri,646,Mahuriya,108376,Macro,Organic Carbon,Low,2
+2024-25,Madhya Pradesh,23,Damoh,400,Patera,3804,Bamanpura,461894,Micro,Iron,Sufficient,28
+2024-25,West Bengal,19,Jhargram,703,Nayagram,2996,Kadokata,341019,Micro,Boron,Sufficient,0
+2024-25,Jharkhand,20,Gumla,331,Ghaghra,3156,Chhota Ajiyatu,375566,Macro,Nitrogen,High,0
+2024-25,Gujarat,24,Bhavnagar,443,Gariadhar,4102,Sukhpar,516431,Micro,Copper,Deficient,0
+2024-25,Maharashtra,27,Dhule,474,Dhule,4367,Kusumbe,526577,Macro,Phosphorus,Low,0
+2024-25,Jharkhand,20,Saraikela Kharsawan,341,Kukru,6652,Bandabir,378999,Macro,Organic Carbon,Low,1
+2024-25,Bihar,10,Rohtas,215,Rajpur,2022,Amarpur,251459,Macro,Potassium,Low,0
+2024-25,Maharashtra,27,Raigad,491,Mahad,4528,Kotheri,555077,Micro,Copper,Sufficient,1
+2024-25,Andhra Pradesh,28,Srikakulam,519,Narasannapeta,5561,Varahanarasihma Puram,581442,Macro,Nitrogen,Low,2
+2024-25,Gujarat,24,Sabar Kantha,458,Himatnagar,4222,Rupal,510571,Macro,Phosphorus,Medium,6
+2023-24,Madhya Pradesh,23,Indore,410,Depalpur,3862,Sumatha,476055,Macro,Phosphorus,Medium,179
+2023-24,Madhya Pradesh,23,Guna,406,Chanchoda,3845,Lahareha,499913,Micro,Copper,Deficient,0
+2023-24,Mizoram,15,Kolasib,263,Bilkhawthlir,6521,Buhchangphai,271164,Macro,Nitrogen,High,0
+2024-25,Rajasthan,8,Chittorgarh,95,Rashmi,653,Rewara,99943,Macro,Organic Carbon,Low,20
+2024-25,Rajasthan,8,Jhunjhunu,106,Mandawa,7455,Sainswas,71036,Macro,Phosphorus,Low,0
+2024-25,Madhya Pradesh,23,Pandhurna,785,Pandhurna,3796,Gujarkhedi,495612,Macro,Organic Carbon,Low,15
+2024-25,West Bengal,19,Purba Medinipur,317,Panskura-I,2964,Mahadol Rupchak,344340,Micro,Iron,Sufficient,19
+2024-25,Madhya Pradesh,23,Sehore,427,Ichhawar,3984,Atraliya,483246,Micro,Zinc,Sufficient,4
+2024-25,Gujarat,24,Chhotaudepur,668,Naswadi,4262,Thunpura,520594,Macro,Potassium,Low,0
+2024-25,Madhya Pradesh,23,Khargone (West Nimar),414,Gogawan,3894,Sollana,477720,Micro,Manganese,Sufficient,121
+2024-25,Madhya Pradesh,23,Khandwa (East Nimar),405,Punasa,3842,Bijapur,506016,Macro,Potassium,Low,0
+2024-25,Gujarat,24,Junagadh,448,Vanthali,4144,Ghantiya,514413,Micro,Zinc,Sufficient,11
+2023-24,Gujarat,24,Mahisagar,669,Virpur,4165,Chharvangi,517272,Macro,Phosphorus,Low,0
+2023-24,Tamil Nadu,33,Viluppuram,596,Koliyanur,6459,Cholampundi,632919,Micro,Sulphur,Deficient,18
+2024-25,Odisha,21,Sambalpur,371,Kuchinda,3562,Lasa,381550,Macro,Organic Carbon,Low,39
+2023-24,Madhya Pradesh,23,Sagar,425,Malthone,3969,Pathariya Baman,460061,Macro,Potassium,Low,0
+2024-25,Madhya Pradesh,23,Khandwa (East Nimar),405,Khalwa,3839,Ghutighat,505647,Macro,Nitrogen,Low,65
+2024-25,Rajasthan,8,Alwar,87,Rajgarh,582,Pemawala,73341,Micro,Iron,Deficient,10
+2023-24,Gujarat,24,Kheda,450,Kathlal,4158,Moti Bhanavat,517374,Macro,Organic Carbon,Low,7
+2023-24,Jammu And Kashmir,1,Doda,4,Khellani,6984,Hambal,4219,Macro,Electrical Conductivity,Saline,0
+2023-24,West Bengal,19,Murshidabad,319,Nabagram,3017,Gangarampur,315050,Micro,Boron,Sufficient,6
+2023-24,Gujarat,24,Amreli,439,Kunkavav -Vadia,4066,Talali,515404,Micro,Manganese,Sufficient,10
+2024-25,Assam,18,Kokrajhar,294,Rupshi-Btc,6570,Paglijhorajhar,280419,Macro,Nitrogen,High,1
+2024-25,Bihar,10,Aurangabad,189,Obra,1642,Manikpur,253291,Micro,Manganese,Sufficient,7
+2023-24,Andhra Pradesh,28,Tirupati,752,Dakkili,5383,Bheemavaram,592287,Macro,Nitrogen,Low,1
+2023-24,West Bengal,19,Bankura,305,Bankura-Ii,2775,Belbuni,327140,Macro,Electrical Conductivity,Non Saline,10
+2024-25,Madhya Pradesh,23,Narsimhapur,418,Babai Chichali,3921,Chhawargaon,490926,Macro,Organic Carbon,Medium,13
+2024-25,Andhra Pradesh,28,Alluri Sitharama Raju,745,Ananthagiri,5584,Chintapaka,584385,Macro,Soil Ph,Neutral,2
+2023-24,Jharkhand,20,Dumka,326,Jama,3100,Dudhani,371617,Macro,Potassium,Low,1
+2024-25,Uttarakhand,5,Haridwar,50,Narsan,389,Noorpur,56514,Micro,Copper,Sufficient,1
+2024-25,Bihar,10,Rohtas,215,Dawath,2013,Usari,251089,Macro,Electrical Conductivity,Saline,0
+2024-25,Kerala,32,Kasaragod,558,Parappa,6696,Kinanoor,627155,Micro,Sulphur,Deficient,5
+2023-24,Rajasthan,8,Jhunjhunu,106,Pilani,7456,Bhobiya,71208,Macro,Potassium,Low,0
+2023-24,Bihar,10,Saran,218,Lahladpur,2068,Dandaspur,233212,Micro,Copper,Deficient,0
+2023-24,Madhya Pradesh,23,Sidhi,433,Rampur Naikin,4023,Budhgauna,502309,Micro,Copper,Deficient,0
+2024-25,Odisha,21,Boudh,349,Kantamal,3331,Salepali,417716,Macro,Phosphorus,Low,2
+2023-24,Gujarat,24,Kheda,450,Thasra,4164,Bharthari,517714,Micro,Manganese,Sufficient,10
+2023-24,West Bengal,19,Nadia,320,Chapra,3028,Madhabpur,321596,Macro,Soil Ph,Neutral,24
+2023-24,Rajasthan,8,Alwar,87,Laxmangarh,579,Jhalatala,73672,Micro,Boron,Sufficient,0
+2024-25,Bihar,10,Katihar,201,Pranpur,1812,Baliatha,225381,Micro,Sulphur,Sufficient,2
+2024-25,Madhya Pradesh,23,Sidhi,433,Majhauli,4022,Khajuriha,503210,Macro,Electrical Conductivity,Non Saline,89
+2024-25,Rajasthan,8,Jalore,104,Sayla,706,Sayla,89110,Macro,Soil Ph,Alkaline,24
+2024-25,Rajasthan,8,Nagaur,110,Nagaur,748,Rohini,82800,Macro,Phosphorus,Medium,0
+2024-25,Gujarat,24,Arvalli,672,Meghraj,4226,Behdaj,510393,Macro,Phosphorus,Low,0
+2024-25,Bihar,10,Gopalganj,197,Bhorey,1758,Misrauli,230085,Micro,Iron,Sufficient,4
+2024-25,Rajasthan,8,Ganganagar,100,Raisinghnagar,678,25 Ptd,65387,Micro,Sulphur,Sufficient,5
+2023-24,Rajasthan,8,Banswara,88,Ganoda,7550,Daulat Singh Ka Gara,98617,Macro,Potassium,High,6
+2024-25,Madhya Pradesh,23,Panna,420,Ajaigarh,3930,Raipur,458576,Micro,Sulphur,Sufficient,39
+2024-25,West Bengal,19,Paschim Medinipur,318,Garbeta-Ii,2982,Ashnasholi,336718,Micro,Sulphur,Deficient,0
+2024-25,Tamil Nadu,33,Tiruchirappalli,591,Manapparai,6373,Chithanatham,636048,Macro,Phosphorus,Medium,0
+2023-24,West Bengal,19,Uttar Dinajpur,311,Kaliaganj,2884,Tungail Bilpara,310019,Macro,Soil Ph,Neutral,21
+2023-24,Rajasthan,8,Ganganagar,100,Gharsana,6719,13 Mld-B,66163,Macro,Potassium,Low,0
+2024-25,Bihar,10,Muzaffarpur,208,Minapur,1886,Dubaha,228801,Micro,Sulphur,Deficient,0
+2024-25,Rajasthan,8,Dausa,97,Ramgarh Pachwara,7444,Chak Patalwas,78769,Micro,Sulphur,Deficient,0
+2024-25,Maharashtra,27,Dhule,474,Sakri,4368,Lonkhede,526304,Macro,Nitrogen,Low,18
+2024-25,Jammu And Kashmir,1,Anantnag,1,Dachnipora,3,Adlash Magam,3578,Micro,Copper,Deficient,0
+2024-25,West Bengal,19,South 24 Parganas,304,Falta,2757,Zafarpur,334318,Micro,Iron,Sufficient,56
+2023-24,West Bengal,19,South 24 Parganas,304,Gosaba,2758,Lahiripur,335169,Macro,Potassium,Medium,0
+2024-25,West Bengal,19,North 24 Parganas,303,Bagda,2725,Bayra,322459,Micro,Boron,Sufficient,6
+2024-25,Madhya Pradesh,23,Damoh,400,Damoh,3801,Touri,462395,Micro,Iron,Deficient,159
+2023-24,Maharashtra,27,Beed,470,Majalgaon,4327,Mogara.,559365,Macro,Soil Ph,Alkaline,0
+2023-24,West Bengal,19,Purba Bardhaman,306,Jamal Pur,2805,Krishnachandrapur,320639,Micro,Sulphur,Sufficient,9
+2024-25,Madhya Pradesh,23,Niwari,722,Prithvipur,4031,Atarra,456570,Micro,Iron,Sufficient,20
+2024-25,Bihar,10,Araria,188,Forbesganj,1626,Gadaha,221594,Micro,Iron,Deficient,0
+2024-25,Gujarat,24,Banas Kantha,441,Deesa,4083,Khadosan,508363,Micro,Iron,Deficient,19
+2024-25,Jharkhand,20,Deoghar,324,Sonaraithari,6623,Piparjora,354020,Micro,Zinc,Deficient,3
+2024-25,Tamil Nadu,33,Thoothukkudi,594,Tiruchendur,6430,Arumuganeri,933440,Macro,Nitrogen,Low,5
+2023-24,Madhya Pradesh,23,Mauganj,766,Hanumana,3955,Chhiraha,466174,Macro,Soil Ph,Acidic,0
+2024-25,Bihar,10,Darbhanga,195,Singhwara,1730,Madhupur,226864,Micro,Sulphur,Deficient,0
+2024-25,West Bengal,19,Nadia,320,Nakashipara,3038,Dadupur,321478,Micro,Manganese,Sufficient,23
+2024-25,Puducherry,34,Karaikal,598,Karaikal,6486,Nallazhandur,645002,Macro,Nitrogen,Low,36
+2024-25,Rajasthan,8,Alwar,87,Thanagazi,585,Guwara Kundal,73194,Macro,Nitrogen,Low,0
+2023-24,Madhya Pradesh,23,Chhindwara,399,Harrai,3793,Jamuniya,494222,Macro,Organic Carbon,High,43
+2023-24,Rajasthan,8,Banswara,88,Ghatol,592,Amali Phala,98443,Micro,Boron,Deficient,0
+2023-24,Gujarat,24,Bharuch,442,Jhagadia,4096,Limodara,522208,Macro,Phosphorus,Medium,0
+2024-25,Andhra Pradesh,28,Ananthapuramu,502,Brahmasamudram,4694,Bhyravanithippa,594929,Macro,Organic Carbon,High,0
+2024-25,Jammu And Kashmir,1,Samba,624,Samba,64,Manohar Gopala,6515,Macro,Potassium,Medium,4
+2024-25,Meghalaya,17,Ri Bhoi,276,Umsning,2470,Lum Nongrim Dewlieh,277928,Micro,Manganese,Sufficient,23
+2023-24,Madhya Pradesh,23,Satna,426,Rampur Baghelan,3979,Khamhariya,464227,Micro,Boron,Sufficient,41
+2023-24,Assam,18,Goalpara,287,Jaleswar,2571,Bannyguri,281830,Micro,Sulphur,Sufficient,35
+2024-25,Madhya Pradesh,23,Mandla,415,Bichhiya,3900,Khuluwa,493273,Micro,Zinc,Sufficient,29
+2023-24,Karnataka,29,Belagavi,527,Athni,5771,Balligeri,597263,Macro,Organic Carbon,Low,116
+2024-25,Jharkhand,20,Palamu,338,Pipra,6645,Andharibag Khurd,365396,Micro,Iron,Deficient,0
+2023-24,Maharashtra,27,Gadchiroli,475,Sironcha,4382,Rangayapalli W.L.,540050,Micro,Copper,Deficient,10
+2024-25,Andhra Pradesh,28,Visakhapatnam,520,Padmanabham,5610,Pandrangi,586129,Micro,Iron,Sufficient,55
+2023-24,Madhya Pradesh,23,Ratlam,423,Bajna,3949,Ambapada Khurd,470757,Macro,Electrical Conductivity,Saline,0
+2024-25,Bihar,10,Samastipur,217,Hasanpur,2042,Dudhail,237284,Micro,Copper,Sufficient,15
+2024-25,Maharashtra,27,Raigad,491,Mangaon,4529,Harwandi,554597,Macro,Soil Ph,Alkaline,0
+2024-25,Assam,18,Dima Hasao,299,Jatinga Valley,2691,N. Leikul,298627,Micro,Boron,Deficient,11
+2023-24,West Bengal,19,Purba Medinipur,317,Bhagawanpur-Ii,2948,Idalbar,345353,Macro,Soil Ph,Neutral,2
+2024-25,Bihar,10,Bhagalpur,192,Shahkund,1686,Sarokh,239743,Macro,Soil Ph,Neutral,4
+2024-25,Odisha,21,Deogarh,351,Tileibani,3348,Mundagohira,383256,Macro,Nitrogen,High,0
+2024-25,Assam,18,Tinsukia,302,Digboi,2717,Hollong Na Gaon No.1,290788,Macro,Phosphorus,High,21
+2024-25,Madhya Pradesh,23,Sehore,427,Sehore,3986,Murali,482609,Micro,Iron,Deficient,1
+2023-24,Madhya Pradesh,23,Jhabua,412,Jhabua,3875,Pitol Khurd,504565,Macro,Soil Ph,Acidic,0
+2024-25,Jharkhand,20,Hazaribagh,332,Chouparan,3166,Chai Kalan,367739,Micro,Sulphur,Sufficient,0
+2023-24,Gujarat,24,Ahmedabad,438,Viramgam,4059,Karakathal,511535,Macro,Organic Carbon,Low,8
+2024-25,Odisha,21,Balangir,345,Titlagarh,3296,Pipalpadar,421445,Micro,Manganese,Sufficient,14
+2024-25,Odisha,21,Baleshwar,346,Baleshwar,3299,Panchuria(Pachhudia),392769,Macro,Nitrogen,High,0
+2024-25,Assam,18,Hojai,709,Dhalpukhuri,2660,Pachim Nandapur,285177,Micro,Boron,Deficient,0
+2023-24,Himachal Pradesh,2,Shimla,23,Rampur,191,Suru (49/1),23537,Micro,Manganese,Deficient,0
+2024-25,Arunachal Pradesh,12,East Kameng,231,Seppa,2180,Sengriwa,262045,Micro,Manganese,Sufficient,12
+2024-25,Karnataka,29,Bagalkote,524,Bilagi,5755,Hosa Korti,598500,Macro,Potassium,Medium,0
+2024-25,Assam,18,Dibrugarh,286,Chabua,2567,Nalani Hulla,291429,Macro,Soil Ph,Neutral,186
+2024-25,West Bengal,19,North 24 Parganas,303,Hasnabad,2738,Habaspur,323912,Macro,Potassium,Low,42
+2024-25,Bihar,10,Gopalganj,197,Panchdeori,1765,Bankatia,230192,Micro,Boron,Sufficient,3
+2023-24,Sikkim,11,Soreng,742,Soreng,2160,Karthok,261078,Macro,Organic Carbon,Low,21
+2023-24,Andhra Pradesh,28,Sri Potti Sriramulu Nellore,515,Bogole,5377,Jakkepalligudur,591724,Micro,Boron,Deficient,5
+2024-25,Gujarat,24,Sabar Kantha,458,Himatnagar,4222,Medi Timba,510236,Macro,Potassium,Low,0
+2024-25,Bihar,10,Kaimur (Bhabua),200,Nuaon,1795,Morath,249093,Macro,Soil Ph,Acidic,0
+2024-25,Tamil Nadu,33,Dindigul,572,Oddanchatram,6147,Navakani,635197,Macro,Soil Ph,Neutral,18
+2024-25,Madhya Pradesh,23,Sidhi,433,Majhauli,4022,Tenkar,503123,Macro,Organic Carbon,Medium,29
+2024-25,Madhya Pradesh,23,Sheopur,431,Sheopur,4009,Lalitpura,451779,Micro,Zinc,Sufficient,3
+2023-24,West Bengal,19,Purba Medinipur,317,Kolaghat,2958,Gopal Chak,344361,Macro,Phosphorus,Medium,0
+2024-25,Andhra Pradesh,28,Kurnool,511,Tuggali,5198,Mukkella,594448,Macro,Organic Carbon,High,0
+2023-24,Gujarat,24,Gir Somnath,675,Una,4143,Naliya Mandvi,515370,Micro,Copper,Deficient,0
+2023-24,Andhra Pradesh,28,Prakasam,517,Kanigiri,5472,Sankavaram,591260,Macro,Soil Ph,Neutral,4
+2024-25,Odisha,21,Sambalpur,371,Kuchinda,3562,Ganmunda,381404,Macro,Organic Carbon,Medium,0
+2024-25,West Bengal,19,Paschim Medinipur,318,Keshiary,2989,Lenga Mara,343481,Macro,Phosphorus,Medium,317
+2024-25,Bihar,10,Darbhanga,195,Bahadurpur,1715,Premjiwar,227404,Macro,Organic Carbon,High,1
+2024-25,Madhya Pradesh,23,Betul,394,Bhainsdehi,3764,Mathni Ryt,485333,Micro,Iron,Sufficient,126
+2023-24,Madhya Pradesh,23,Khandwa (East Nimar),405,Khalwa,3839,Dabhiya,505577,Macro,Soil Ph,Neutral,27
+2023-24,Gujarat,24,Bhavnagar,443,Palitana,4105,Jivapur,516525,Micro,Manganese,Deficient,6
+2024-25,Rajasthan,8,Jhalawar,105,Aklera,6853,Sara Kuan,104378,Micro,Copper,Deficient,0
+2023-24,Maharashtra,27,Satara,494,Phaltan,4567,Ghadgemala,563263,Macro,Nitrogen,Low,25
+2024-25,Madhya Pradesh,23,Shivpuri,432,Karera,4012,Sahriya,455703,Micro,Iron,Deficient,1
+2023-24,Chhattisgarh,22,Raigarh,386,Kharsia,3687,Ulda,435199,Macro,Phosphorus,High,0
+2024-25,Gujarat,24,Bhavnagar,443,Sihor,4106,Ambla,516361,Macro,Organic Carbon,High,11
+2023-24,Madhya Pradesh,23,Sehore,427,Nasrullaganj,3985,Nayagaon,929346,Macro,Organic Carbon,Low,0
+2023-24,Rajasthan,8,Bharatpur,91,Nadbai,615,Nagla Mai,74519,Macro,Nitrogen,Medium,0
+2024-25,West Bengal,19,Purba Medinipur,317,Bhagawanpur-Ii,2948,Alukaranbar,345227,Micro,Copper,Sufficient,1
+2024-25,Uttar Pradesh,9,Aligarh,119,Tappal,829,Kadirpur Karah,121718,Micro,Boron,Deficient,20
+2024-25,Maharashtra,27,Latur,481,Jalkot,4435,Haladwadhavana,560439,Macro,Electrical Conductivity,Saline,0
+2024-25,Andhra Pradesh,28,Annamayya,753,Nimmanapalle,4775,Bandlapai,596153,Micro,Manganese,Sufficient,45
+2024-25,Kerala,32,Kottayam,560,Uzhavoor,6018,Kanakkari,628129,Macro,Organic Carbon,High,22
+2024-25,Rajasthan,8,Salumbar,777,Jaisamand,7385,Khetavat Pura,107455,Micro,Copper,Deficient,0
+2024-25,West Bengal,19,South 24 Parganas,304,Budge Budge-Ii,2752,Chak Kashipur (Ct),333385,Macro,Soil Ph,Acidic,0
+2024-25,Rajasthan,8,Nagaur,110,Jayal,742,Somna,82689,Macro,Nitrogen,Medium,0
+2023-24,Gujarat,24,Banas Kantha,441,Danta,4081,Nagel,507969,Macro,Nitrogen,Low,6
+2024-25,Andhra Pradesh,28,West Godavari,523,Akividu,5708,Cherukumilli,588601,Micro,Copper,Deficient,0
+2024-25,Himachal Pradesh,2,Solan,25,Nalagarh,203,Bahli (246),20629,Macro,Potassium,High,4
+2024-25,West Bengal,19,Murshidabad,319,Raghunathganj-I,3019,Dafarpur (Ct),314055,Micro,Sulphur,Sufficient,32
+2024-25,Madhya Pradesh,23,Khargone (West Nimar),414,Maheshwar,3897,Mohida,476893,Macro,Phosphorus,High,4
+2024-25,Odisha,21,Kalahandi,358,Dharamagarh,3410,Khairpadar,423962,Micro,Copper,Deficient,0
+2024-25,Maharashtra,27,Jalgaon,478,Pachora,4407,Pahan,527876,Macro,Nitrogen,Low,20
+2023-24,West Bengal,19,Jalpaiguri,314,Matiali,2928,Purbba Batabari,307013,Micro,Sulphur,Sufficient,1
+2024-25,Gujarat,24,Kachchh,449,Nakhatrana,4154,Khombhdi Nani,506966,Micro,Iron,Deficient,30
+2024-25,Uttar Pradesh,9,Etawah,139,Chakarnagar,1081,Jagtoli,147951,Macro,Nitrogen,High,0
+2024-25,Maharashtra,27,Washim,499,Washim,4617,Anjankheda,531196,Micro,Sulphur,Deficient,2
+2024-25,Rajasthan,8,Jhunjhunu,106,Pilani,7456,Sardarpura,71120,Macro,Organic Carbon,Low,11
+2024-25,Maharashtra,27,Bhandara,471,Mohadi,4335,Tanga,536828,Macro,Organic Carbon,Medium,5
+2023-24,Gujarat,24,Dahod,445,Dahod,4111,Sakarda,519396,Macro,Electrical Conductivity,Saline,6
+2023-24,Madhya Pradesh,23,Seoni,428,Seoni,3994,Dorlichhatarpur,496847,Micro,Sulphur,Deficient,0
+2024-25,Odisha,21,Baleshwar,346,Bhograi,3302,Batagan,391602,Micro,Iron,Sufficient,1
+2023-24,Jharkhand,20,Koderma,334,Chandwara,3181,Chandwara,350032,Micro,Manganese,Deficient,0
+2024-25,Madhya Pradesh,23,Barwani,393,Sendhawa,3759,Dudhkheda,478670,Macro,Potassium,Low,4
+2023-24,West Bengal,19,Uttar Dinajpur,311,Raiganj,2886,Darra,309619,Macro,Electrical Conductivity,Saline,0
+2024-25,West Bengal,19,Paschim Medinipur,318,Salbani,2999,Brindabanpur,338947,Macro,Organic Carbon,Medium,0
+2024-25,Rajasthan,8,Jodhpur,107,Tinwari,6855,Bhainser Kotwali,84702,Macro,Soil Ph,Alkaline,6
+2024-25,Madhya Pradesh,23,Raisen,421,Gairatganj,3937,Behra,483971,Micro,Boron,Sufficient,17
+2024-25,Tamil Nadu,33,Madurai,578,Madurai East,6219,Andaman,640583,Micro,Iron,Deficient,2
+2024-25,Himachal Pradesh,2,Una,26,Gagret,207,Dangoh Khurd (121),18108,Macro,Nitrogen,High,0
+2024-25,Gujarat,24,Kachchh,449,Rapar,4155,Vrajvani,506532,Macro,Phosphorus,Medium,16
+2024-25,West Bengal,19,Paschim Medinipur,318,Pingla,2997,Mian Chak,342625,Macro,Nitrogen,High,0
+2024-25,Assam,18,Cachar,282,Lakhipur,2514,Bansadoba,906219,Macro,Electrical Conductivity,Saline,0
+2024-25,West Bengal,19,Hooghly,312,Dhaniakhali,2892,Manikpur,324706,Micro,Boron,Sufficient,4
+2023-24,Himachal Pradesh,2,Kangra,18,Fatehpur,154,Moch Jhikla (89),8975,Micro,Boron,Deficient,0
+2024-25,Madhya Pradesh,23,Alirajpur,639,Udaigarh,3884,Ambakhedi,505023,Micro,Boron,Deficient,70
+2023-24,West Bengal,19,Birbhum,307,Rajnagar,2840,Deoanganja,316944,Macro,Electrical Conductivity,Saline,0
+2024-25,Assam,18,Kokrajhar,294,Kokrajhar,2638,Gaurangtaki,280264,Macro,Nitrogen,High,0
+2023-24,West Bengal,19,Murshidabad,319,Kandi,3013,Brahmanpara,315290,Macro,Electrical Conductivity,Saline,0
+2024-25,Andhra Pradesh,28,Alluri Sitharama Raju,745,Rampachodavaram,4907,Gunjugudem,587142,Macro,Phosphorus,High,1
+2023-24,Uttar Pradesh,9,Gorakhpur,148,Piprauli,1184,Deipar,185332,Macro,Soil Ph,Acidic,0
+2024-25,Jharkhand,20,Lohardaga,336,Senha,3197,Chitri,363159,Macro,Nitrogen,Medium,5
+2024-25,Madhya Pradesh,23,Shivpuri,432,Pohri,4017,Kemai,455058,Macro,Organic Carbon,High,0
+2024-25,Gujarat,24,Patan,455,Santalpur,4200,Vaghpura,508656,Micro,Iron,Sufficient,34
+2024-25,Rajasthan,8,Nagaur,110,Riyan Badi,750,Bhagwanpura,83277,Micro,Zinc,Sufficient,0
+2024-25,Madhya Pradesh,23,Ashoknagar,391,Ashoknagar,3740,Chhaprai Mafi,500352,Macro,Organic Carbon,Medium,2
+2024-25,Karnataka,29,Kodagu,541,Madikeri,5861,Ballamavati,617843,Micro,Iron,Deficient,2
+2024-25,Madhya Pradesh,23,Mandsaur,416,Sitamau,3913,Dhabla Bhagwan,469931,Macro,Nitrogen,Medium,3
+2023-24,Rajasthan,8,Ganganagar,100,Vijainagar,6869,16 Sd,66626,Macro,Electrical Conductivity,Saline,1
+2024-25,Kerala,32,Thrissur,566,Puzhakkal,6094,Avanur (Ct),627827,Micro,Boron,Deficient,3
+2024-25,Maharashtra,27,Chandrapur,473,Sindewahi,4365,Mendhamal,541037,Micro,Manganese,Deficient,1
+2024-25,Bihar,10,Bhojpur,193,Udwantnagar,1702,Indarpura,247091,Micro,Iron,Deficient,0
+2023-24,Haryana,6,Karnal,67,Gharaunda (Part),512,Garhi Maltan (26),59378,Macro,Phosphorus,Low,199
+2024-25,Madhya Pradesh,23,Sehore,427,Ichhawar,3984,Bawadiya Noabad,483269,Macro,Electrical Conductivity,Saline,0
+2024-25,Andhra Pradesh,28,Tirupati,752,Kota,5394,Chittodu,592519,Macro,Phosphorus,Low,26
+2024-25,Bihar,10,Nalanda,209,Bind,1897,Jakki,244440,Micro,Sulphur,Deficient,0
+2024-25,Tamil Nadu,33,Namakkal,580,Mallasamudram,6243,Goundampalaiyam,634387,Macro,Soil Ph,Alkaline,2
+2024-25,Bihar,10,Samastipur,217,Tajpur,2055,Sadipur,236674,Micro,Zinc,Deficient,4
+2024-25,Himachal Pradesh,2,Shimla,23,Rampur,191,Badhal (50),23538,Macro,Organic Carbon,Medium,0
+2024-25,Maharashtra,27,Nagpur,484,Umred,4456,Davha,536172,Micro,Boron,Deficient,0
+2024-25,Chhattisgarh,22,Kondagaon,643,Keshkal,3596,Khalemurvend,448555,Micro,Iron,Deficient,124
+2024-25,Tamil Nadu,33,Madurai,578,Chellampatti,6216,Valandur,640817,Micro,Zinc,Deficient,1
+2024-25,Odisha,21,Baleshwar,346,Baleshwar,3299,Chhatara,392260,Micro,Manganese,Deficient,1
+2024-25,Meghalaya,17,West Jaintia Hills,275,Thadlaskein,2467,Mupliang,279147,Micro,Iron,Sufficient,15
+2024-25,Bihar,10,Muzaffarpur,208,Paroo,1890,Chochahi Chhapra Kashijha,228226,Micro,Boron,Deficient,38
+2023-24,Rajasthan,8,Bharatpur,91,Nadbai,615,Karhi,74459,Macro,Nitrogen,Medium,0
+2024-25,Jharkhand,20,Saraikela Kharsawan,341,Seraikella,3253,Jagarnathpur,379359,Micro,Manganese,Deficient,18
+2023-24,Madhya Pradesh,23,Ratlam,423,Bajna,3949,Badlipada,470773,Macro,Nitrogen,Medium,0
+2024-25,Bihar,10,Sitamarhi,221,Parihar,2099,Sahjauli,219170,Micro,Zinc,Deficient,0
+2024-25,Gujarat,24,Kheda,450,Kheda,4159,Pansoli,517507,Macro,Organic Carbon,Medium,20
+2023-24,West Bengal,19,Paschim Medinipur,318,Debra,2980,Dabadari,342235,Macro,Electrical Conductivity,Saline,0
+2024-25,Assam,18,Sonitpur,301,Dhekiajuli,2709,Mijibari Bangali,285660,Macro,Organic Carbon,Medium,1
+2023-24,Jharkhand,20,Giridih,329,Bengabad,3132,Dumarjor,351657,Macro,Electrical Conductivity,Non Saline,24
+2023-24,Tamil Nadu,33,Perambalur,581,Alathur,6254,Thimmur,636295,Micro,Copper,Sufficient,100
+2023-24,West Bengal,19,Malda,316,Ratua-Ii,2946,Gobarjana,312481,Macro,Potassium,Low,42
+2024-25,Chhattisgarh,22,Jashpur,380,Kunkuri,3654,Nawapara,434037,Macro,Nitrogen,Low,131
+2023-24,Jharkhand,20,Chatra,323,Simaria,3080,Edla,349361,Macro,Phosphorus,Low,0
+2023-24,Gujarat,24,Bharuch,442,Amod,4091,Kerwada,521985,Micro,Zinc,Deficient,6
+2024-25,Karnataka,29,Shivamogga,547,Shikarpur,5901,Hirekalavathi,607770,Micro,Copper,Sufficient,6
+2023-24,Andhra Pradesh,28,Alluri Sitharama Raju,745,Y. Ramavaram,4920,Yerramreddipalem,586771,Micro,Manganese,Sufficient,3
+2024-25,West Bengal,19,Purba Bardhaman,306,Ketugram-Ii,2812,Kalyanpur,319275,Micro,Zinc,Sufficient,7
+2023-24,Madhya Pradesh,23,Sehore,427,Sehore,3986,Kadrabad,482847,Macro,Soil Ph,Neutral,1
+2024-25,Odisha,21,Kalahandi,358,Junagarh,3413,Rajapur,423809,Macro,Potassium,Low,0
+2023-24,West Bengal,19,North 24 Parganas,303,Barasat-I,2726,Dubgaria,323152,Macro,Potassium,High,4
+2024-25,Rajasthan,8,Banswara,88,Garhi,591,Guweriya,98782,Macro,Organic Carbon,Medium,5
+2024-25,Odisha,21,Khordha,362,Bolagarh,3461,Manibandha,407172,Macro,Soil Ph,Acidic,12
+2024-25,Uttar Pradesh,9,Jaunpur,152,Machchali Shahar,1232,Kasba Dhirua Khas,201505,Macro,Soil Ph,Acidic,0
+2024-25,Odisha,21,Jagatsinghapur,355,Kujang,3390,Talapada,397218,Macro,Soil Ph,Acidic,9
+2024-25,Assam,18,West Karbi Anglong,710,Socheng,2626,Hijunglangso,911315,Macro,Organic Carbon,Medium,3
+2023-24,Jharkhand,20,Chatra,323,Kanhachatti,6690,Debra,348905,Micro,Zinc,Sufficient,13
+2024-25,Uttarakhand,5,Bageshwar,46,Bageshwar,363,Kholi,50932,Micro,Boron,Sufficient,55
+2024-25,Assam,18,Sonitpur,301,Bihaguri,2705,Erasuti Pather,285500,Micro,Sulphur,Sufficient,13
+2024-25,West Bengal,19,Dakshin Dinajpur,310,Gangarampur,2872,Chandura,310712,Micro,Zinc,Sufficient,6
+2024-25,Assam,18,Biswanath,705,Baghmara,2702,Nahar Bari,286707,Macro,Phosphorus,High,31
+2023-24,Gujarat,24,Panch Mahals,454,Kalol,4189,Delol,518685,Micro,Manganese,Deficient,0
+2024-25,Andhra Pradesh,28,Alluri Sitharama Raju,745,Chintapalle,5589,Bennavaram,585208,Micro,Iron,Deficient,0
+2024-25,Maharashtra,27,Pune,490,Indapur,4516,Hagarewadi,557050,Macro,Organic Carbon,High,0
+2024-25,Gujarat,24,Mahisagar,669,Kadana,4188,Tarkoni Nal,517877,Micro,Boron,Sufficient,20
+2024-25,Bihar,10,Madhubani,206,Bisfi,1852,Sakrari,220379,Macro,Nitrogen,Low,16
+2024-25,West Bengal,19,Murshidabad,319,Bhagawangola-I,3005,Digha,314460,Macro,Soil Ph,Neutral,3
+2024-25,West Bengal,19,Nadia,320,Krishnaganj,3034,Gopipur,321794,Macro,Soil Ph,Alkaline,0
+2023-24,Andhra Pradesh,28,West Godavari,523,Narsapur,5732,Kopparru,588760,Micro,Iron,Sufficient,5
+2024-25,Rajasthan,8,Sawai Madhopur,113,Malarna Doongar,7429,Malarna Doongar,77396,Macro,Nitrogen,Medium,0
+2024-25,Tamil Nadu,33,Thiruvallur,589,Ellapuram,6346,Melmaligaipattu,628820,Micro,Copper,Sufficient,22
+2024-25,Karnataka,29,Chamarajanagar,531,Chamarajanagar,5798,Hanchithalapura,619764,Macro,Organic Carbon,High,7
+2024-25,Madhya Pradesh,23,Sheopur,431,Sheopur,4009,Hansalpur,451566,Macro,Phosphorus,High,3
+2024-25,Odisha,21,Dhenkanal,352,Odapada,3355,Charadagadia,402901,Micro,Manganese,Deficient,0
+2024-25,Uttarakhand,5,Pauri Garhwal,52,Bironkhal,399,Arkandyee Palli,46740,Macro,Phosphorus,Medium,3
+2024-25,Madhya Pradesh,23,Neemuch,419,Manasa,3928,Talau,468913,Macro,Electrical Conductivity,Non Saline,42
+2023-24,West Bengal,19,Alipurduar,664,Alipurduar-Ii,2920,Madhya Parokata,307333,Micro,Copper,Sufficient,26
+2023-24,Gujarat,24,Gir Somnath,675,Sutrapada,4141,Matana,515095,Micro,Manganese,Sufficient,0
+2024-25,Tamil Nadu,33,Coimbatore,569,Annur,6102,Kanuvakkarai,644408,Micro,Manganese,Sufficient,3
+2023-24,Tamil Nadu,33,Viluppuram,596,Marakkanam,6461,Palamukkal,632665,Micro,Copper,Deficient,0
+2024-25,Madhya Pradesh,23,Seoni,428,Kahnapas(Ghansaur),3990,Chatua,496182,Macro,Organic Carbon,Medium,7
+2024-25,Bihar,10,Purbi Champaran,213,Dhaka,1976,Gurhanwa,217824,Macro,Electrical Conductivity,Saline,0
+2024-25,Maharashtra,27,Jalna,479,Jalna,4416,Somnath,547571,Macro,Nitrogen,Medium,6
+2024-25,Assam,18,Cachar,282,Rajabazar,2517,Kamranga Bond Pt I,299756,Micro,Manganese,Sufficient,1
+2024-25,Maharashtra,27,Washim,499,Washim,4617,Sawargaon Jire,531169,Macro,Organic Carbon,Low,0
+2024-25,Karnataka,29,Ballari,528,Ballari,5781,Handihal,604886,Micro,Boron,Deficient,109
+2024-25,Madhya Pradesh,23,Katni,413,Rithi,3889,Umariya,488225,Micro,Zinc,Sufficient,16
+2024-25,Jharkhand,20,Hazaribagh,332,Padma,3173,Partan,368033,Macro,Phosphorus,Low,0
+2024-25,Rajasthan,8,Ganganagar,100,Padampur,677,5 Dd,64855,Macro,Organic Carbon,Low,19
+2024-25,Tamil Nadu,33,Krishnagiri,577,Uthangarai,6213,Andiyur,644176,Macro,Phosphorus,Medium,0
+2024-25,West Bengal,19,Purba Medinipur,317,Bhagawanpur-Ii,2948,Uttar Chak,345262,Macro,Organic Carbon,Low,0
+2023-24,West Bengal,19,Hooghly,312,Goghat-Ii,2894,Pandugram,324183,Macro,Phosphorus,High,9
+2024-25,Himachal Pradesh,2,Kullu,20,Anni,168,Bishladhar (23/73),12943,Micro,Copper,Sufficient,20
+2023-24,West Bengal,19,Howrah,313,Sankrail,2913,Alampur,332852,Macro,Soil Ph,Alkaline,0
+2024-25,Rajasthan,8,Sirohi,115,Reodar,783,Nimtalai,90263,Micro,Iron,Sufficient,0
+2023-24,Gujarat,24,Bharuch,442,Anklesvar,4092,Bhadi,522380,Micro,Boron,Sufficient,10
+2024-25,Madhya Pradesh,23,Sagar,425,Kesli,3967,Mandki,461237,Micro,Iron,Deficient,0
+2024-25,Uttar Pradesh,9,Kheri,159,Nighasan,1304,Mudan Bujurg,135051,Macro,Potassium,Medium,100
+2023-24,Haryana,6,Jind,65,Jind,499,Kharkramji (68),60144,Macro,Electrical Conductivity,Non Saline,185
+2024-25,Andhra Pradesh,28,Srikakulam,519,Pathapatnam,5564,Routhupuram,580139,Macro,Potassium,Medium,3
+2024-25,Bihar,10,Saharsa,216,Mahishi,2031,Dhamwara,226366,Macro,Soil Ph,Neutral,17
+2023-24,Jharkhand,20,Bokaro,322,Peterwar,3071,Korarma,362423,Macro,Phosphorus,Low,3
+2023-24,Gujarat,24,Kachchh,449,Abdasa,4146,Daha,507180,Macro,Potassium,Low,0
+2023-24,Maharashtra,27,Yavatmal,500,Yavatmal,4632,Bhari,542380,Macro,Potassium,High,1
+2023-24,Tamil Nadu,33,Viluppuram,596,Vikravandi,6474,Avadaiyarpattu,632885,Micro,Sulphur,Deficient,27
+2024-25,Bihar,10,Samastipur,217,Bithan,2040,Bajos Sarakat,237391,Macro,Nitrogen,Low,13
+2024-25,Gujarat,24,Mahisagar,669,Lunawada,4191,Senadaria Gorada,518202,Macro,Nitrogen,Low,10
+2023-24,Andhra Pradesh,28,Tirupati,752,Vadamalapeta,4806,Ayyannagaripalle,596268,Micro,Manganese,Deficient,0
+2024-25,Maharashtra,27,Chandrapur,473,Warora,4366,Wadadhamal,540301,Macro,Nitrogen,Low,15
+2023-24,Rajasthan,8,Baran,89,Chhabra,599,Narsinghpura,103406,Macro,Nitrogen,Medium,0
+2024-25,Bihar,10,Patna,212,Maner,1959,Bank,245208,Macro,Nitrogen,Medium,31
+2024-25,Kerala,32,Malappuram,562,Kalikavu,6692,Amarambalam,627476,Micro,Boron,Deficient,111
+2024-25,Maharashtra,27,Chhatrapati Sambhajinagar,469,Paithan,4316,Georai Marda,549518,Macro,Electrical Conductivity,Saline,0
